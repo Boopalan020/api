@@ -10,12 +10,12 @@
   "author": "M Boopalan",
   "license": "ISC",
   "dependencies": {
-    "cookie-session": "^1.4.0",
+    "cookie-session": "^2.1.1",
     "cors": "^2.8.5",
     "express": "^4.17.1",
-    "mongoose": "^5.9.20",
+    "mongoose": "^9.13.4",
     "morgan": "^1.10.0",
-    "passport": "^0.4.1",
+    "passport": "^0.7.0",
     "passport-google-oauth2": "^0.2.0",
     "path": "^0.12.7"
   }
